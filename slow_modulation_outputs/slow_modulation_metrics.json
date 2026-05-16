@@ -1,0 +1,396 @@
+{
+  "config": {
+    "preprocessed_input_file": "preprocess_outputs/preprocessed_ppg.npz",
+    "slow_modulation_band_hz": [
+      0.15,
+      0.45
+    ],
+    "heart_band_hz": [
+      0.7,
+      1.8
+    ],
+    "window_seconds": 30.0,
+    "step_seconds": 10.0,
+    "partial_slow_subtraction_strength": 0.75,
+    "common_mode_subtraction_strength": 0.95
+  },
+  "recommended_method": "bandstop_full",
+  "methods": {
+    "input_ac": {
+      "label": "input AC",
+      "method_score": 0.0,
+      "channels": {
+        "red": {
+          "slow_peak_hz": 0.30517578125,
+          "slow_peak_period_seconds": 3.2768,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 7.576622048656713e-05,
+          "heart_power": 3.4097825042041286e-06,
+          "slow_band_rms": 0.008704379385491371,
+          "heart_band_rms": 0.0018465596400344421,
+          "slow_to_heart_power_ratio": 22.220243717277175,
+          "heart_peak_prominence_db": 15.196704674524588,
+          "residual_slow_fraction": 0.9999999868015063,
+          "heart_power_retention": 0.9999997067262486,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "ir": {
+          "slow_peak_hz": 0.30517578125,
+          "slow_peak_period_seconds": 3.2768,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 8.54900710824848e-05,
+          "heart_power": 4.371088744387894e-06,
+          "slow_band_rms": 0.009246084094495614,
+          "heart_band_rms": 0.0020907148883546733,
+          "slow_to_heart_power_ratio": 19.558068143589765,
+          "heart_peak_prominence_db": 16.639637741920133,
+          "residual_slow_fraction": 0.9999999883027354,
+          "heart_power_retention": 0.9999997712240977,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "green": {
+          "slow_peak_hz": 0.30517578125,
+          "slow_peak_period_seconds": 3.2768,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 4.7163794788312254e-05,
+          "heart_power": 8.804309489193053e-06,
+          "slow_band_rms": 0.006867590173293122,
+          "heart_band_rms": 0.002967205670187534,
+          "slow_to_heart_power_ratio": 5.356898174616169,
+          "heart_peak_prominence_db": 24.798682319124993,
+          "residual_slow_fraction": 0.999999978797296,
+          "heart_power_retention": 0.9999998864192715,
+          "heart_peak_shift_bpm": 0.0
+        }
+      },
+      "slow_band_corr": {
+        "red": {
+          "red": 0.9999999999999998,
+          "ir": 0.9986510288085824,
+          "green": 0.8632269533070555
+        },
+        "ir": {
+          "red": 0.9986510288085824,
+          "ir": 1.0,
+          "green": 0.8703776443303057
+        },
+        "green": {
+          "red": 0.8632269533070555,
+          "ir": 0.8703776443303057,
+          "green": 1.0
+        }
+      },
+      "heart_band_corr": {
+        "red": {
+          "red": 1.0,
+          "ir": 0.9903526467373708,
+          "green": 0.8110332658866807
+        },
+        "ir": {
+          "red": 0.9903526467373707,
+          "ir": 1.0,
+          "green": 0.8544119574429361
+        },
+        "green": {
+          "red": 0.8110332658866808,
+          "ir": 0.8544119574429361,
+          "green": 1.0
+        }
+      },
+      "r_proxy": {
+        "r_heart_rms_mean": 0.8847740664723281,
+        "r_heart_rms_std": 0.0288915713680299,
+        "r_heart_rms_cv": 0.032654179708488155,
+        "r_heart_rms_mad": 0.023741289304187785,
+        "r_slow_coupling": -0.03237004938783972
+      },
+      "red_ir_heart_corr": 0.9903526467373708,
+      "red_ir_heart_lag_ms": 0.0
+    },
+    "partial_slow_subtraction": {
+      "label": "partial slow subtraction",
+      "method_score": 81.83154947727675,
+      "channels": {
+        "red": {
+          "slow_peak_hz": 0.30517578125,
+          "slow_peak_period_seconds": 3.2768,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 5.061422253730415e-06,
+          "heart_power": 3.391589372390543e-06,
+          "slow_band_rms": 0.00224976048808099,
+          "heart_band_rms": 0.0018416268276690974,
+          "slow_to_heart_power_ratio": 1.4923447993405232,
+          "heart_peak_prominence_db": 15.195593548586398,
+          "residual_slow_fraction": 0.06680314993176442,
+          "heart_power_retention": 0.9946641387081753,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "ir": {
+          "slow_peak_hz": 0.30517578125,
+          "slow_peak_period_seconds": 3.2768,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 5.7166700503600045e-06,
+          "heart_power": 4.350203916487939e-06,
+          "slow_band_rms": 0.002390955886326639,
+          "heart_band_rms": 0.002085714246124799,
+          "slow_to_heart_power_ratio": 1.3141151187368103,
+          "heart_peak_prominence_db": 16.638534556723336,
+          "residual_slow_fraction": 0.06686940262308232,
+          "heart_power_retention": 0.9952218258783703,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "green": {
+          "slow_peak_hz": 0.30517578125,
+          "slow_peak_period_seconds": 3.2768,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 3.2587326125019144e-06,
+          "heart_power": 8.793042465165731e-06,
+          "slow_band_rms": 0.0018051960039014918,
+          "heart_band_rms": 0.0029653064706983883,
+          "slow_to_heart_power_ratio": 0.37060349188669617,
+          "heart_peak_prominence_db": 24.801515283400192,
+          "residual_slow_fraction": 0.0690939428863668,
+          "heart_power_retention": 0.9987201696213289,
+          "heart_peak_shift_bpm": 0.0
+        }
+      },
+      "slow_band_corr": {
+        "red": {
+          "red": 0.9999999999999998,
+          "ir": 0.9984338076327022,
+          "green": 0.8509874848204317
+        },
+        "ir": {
+          "red": 0.9984338076327023,
+          "ir": 1.0,
+          "green": 0.8583104552927087
+        },
+        "green": {
+          "red": 0.8509874848204317,
+          "ir": 0.8583104552927086,
+          "green": 0.9999999999999999
+        }
+      },
+      "heart_band_corr": {
+        "red": {
+          "red": 1.0,
+          "ir": 0.9903448835353392,
+          "green": 0.8113909776900946
+        },
+        "ir": {
+          "red": 0.9903448835353392,
+          "ir": 1.0,
+          "green": 0.8547693930646673
+        },
+        "green": {
+          "red": 0.8113909776900945,
+          "ir": 0.8547693930646671,
+          "green": 1.0
+        }
+      },
+      "r_proxy": {
+        "r_heart_rms_mean": 0.8845242957841443,
+        "r_heart_rms_std": 0.02891267458029989,
+        "r_heart_rms_cv": 0.032687258810268946,
+        "r_heart_rms_mad": 0.0237838454280192,
+        "r_slow_coupling": -0.0985006120724972
+      },
+      "red_ir_heart_corr": 0.9903448835353392,
+      "red_ir_heart_lag_ms": 0.0
+    },
+    "bandstop_full": {
+      "label": "full bandstop",
+      "method_score": 84.68595320717296,
+      "channels": {
+        "red": {
+          "slow_peak_hz": 0.15869140625,
+          "slow_peak_period_seconds": 6.3015384615384615,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 1.742351612172204e-07,
+          "heart_power": 3.386091303991721e-06,
+          "slow_band_rms": 0.00041741485505096776,
+          "heart_band_rms": 0.001840133501676365,
+          "slow_to_heart_power_ratio": 0.05145611683763669,
+          "heart_peak_prominence_db": 15.19522311384453,
+          "residual_slow_fraction": 0.00229964168462738,
+          "heart_power_retention": 0.9930516995629793,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "ir": {
+          "slow_peak_hz": 0.15869140625,
+          "slow_peak_period_seconds": 6.3015384615384615,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 1.9985608194701962e-07,
+          "heart_power": 4.343852113991343e-06,
+          "slow_band_rms": 0.00044705266126824435,
+          "heart_band_rms": 0.002084190997483518,
+          "slow_to_heart_power_ratio": 0.04600894107199268,
+          "heart_peak_prominence_db": 16.638166766245895,
+          "residual_slow_fraction": 0.002337769486896551,
+          "heart_power_retention": 0.9937686865314258,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "green": {
+          "slow_peak_hz": 0.15869140625,
+          "slow_peak_period_seconds": 6.3015384615384615,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 1.045550632825724e-07,
+          "heart_power": 8.789705175376835e-06,
+          "slow_band_rms": 0.0003233497538000801,
+          "heart_band_rms": 0.0029647436947191296,
+          "slow_to_heart_power_ratio": 0.01189517160146595,
+          "heart_peak_prominence_db": 24.802460021461087,
+          "residual_slow_fraction": 0.002216850054899152,
+          "heart_power_retention": 0.9983411178156263,
+          "heart_peak_shift_bpm": 0.0
+        }
+      },
+      "slow_band_corr": {
+        "red": {
+          "red": 1.0,
+          "ir": 0.9948373425957041,
+          "green": 0.8661374099276555
+        },
+        "ir": {
+          "red": 0.9948373425957041,
+          "ir": 0.9999999999999999,
+          "green": 0.8740368429424736
+        },
+        "green": {
+          "red": 0.8661374099276555,
+          "ir": 0.8740368429424736,
+          "green": 0.9999999999999998
+        }
+      },
+      "heart_band_corr": {
+        "red": {
+          "red": 1.0,
+          "ir": 0.9903431595159949,
+          "green": 0.811512976923528
+        },
+        "ir": {
+          "red": 0.9903431595159948,
+          "ir": 1.0,
+          "green": 0.8548908614681009
+        },
+        "green": {
+          "red": 0.811512976923528,
+          "ir": 0.8548908614681009,
+          "green": 1.0
+        }
+      },
+      "r_proxy": {
+        "r_heart_rms_mean": 0.8844431712119379,
+        "r_heart_rms_std": 0.028919421494680096,
+        "r_heart_rms_cv": 0.032697885444713866,
+        "r_heart_rms_mad": 0.023768057081405725,
+        "r_slow_coupling": -0.3527993496304743
+      },
+      "red_ir_heart_corr": 0.9903431595159949,
+      "red_ir_heart_lag_ms": 0.0
+    },
+    "common_mode_removal": {
+      "label": "common-mode removal",
+      "method_score": 83.22995717361846,
+      "channels": {
+        "red": {
+          "slow_peak_hz": 0.1953125,
+          "slow_peak_period_seconds": 5.12,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 2.7528186719132313e-06,
+          "heart_power": 3.387386320815788e-06,
+          "slow_band_rms": 0.0016591620390767237,
+          "heart_band_rms": 0.0018404853492532311,
+          "slow_to_heart_power_ratio": 0.8126672302859855,
+          "heart_peak_prominence_db": 15.193737228483785,
+          "residual_slow_fraction": 0.03633306000882317,
+          "heart_power_retention": 0.9934314940051984,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "ir": {
+          "slow_peak_hz": 0.1953125,
+          "slow_peak_period_seconds": 5.12,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 2.701708531949227e-06,
+          "heart_power": 4.345519653871733e-06,
+          "slow_band_rms": 0.0016436874800123127,
+          "heart_band_rms": 0.0020845910039793735,
+          "slow_to_heart_power_ratio": 0.6217226305303791,
+          "heart_peak_prominence_db": 16.637137040795224,
+          "residual_slow_fraction": 0.03160259976553176,
+          "heart_power_retention": 0.9941501794720662,
+          "heart_peak_shift_bpm": 0.0
+        },
+        "green": {
+          "slow_peak_hz": 0.1953125,
+          "slow_peak_period_seconds": 5.12,
+          "heart_peak_hz": 1.25732421875,
+          "estimated_hr_bpm": 75.439453125,
+          "slow_power": 5.897107622346498e-06,
+          "heart_power": 8.791378628818407e-06,
+          "slow_band_rms": 0.0024283961007929697,
+          "heart_band_rms": 0.0029650259069388257,
+          "slow_to_heart_power_ratio": 0.6707829568655643,
+          "heart_peak_prominence_db": 24.80090440817162,
+          "residual_slow_fraction": 0.1250346271706967,
+          "heart_power_retention": 0.9985311898767634,
+          "heart_peak_shift_bpm": 0.0
+        }
+      },
+      "slow_band_corr": {
+        "red": {
+          "red": 0.9999999999999999,
+          "ir": 0.9627078014319245,
+          "green": -0.8163458398647645
+        },
+        "ir": {
+          "red": 0.9627078014319245,
+          "ir": 1.0,
+          "green": -0.7973672573088894
+        },
+        "green": {
+          "red": -0.8163458398647644,
+          "ir": -0.7973672573088894,
+          "green": 1.0
+        }
+      },
+      "heart_band_corr": {
+        "red": {
+          "red": 1.0,
+          "ir": 0.9903028720077988,
+          "green": 0.811189621953629
+        },
+        "ir": {
+          "red": 0.9903028720077989,
+          "ir": 1.0,
+          "green": 0.8546100372440423
+        },
+        "green": {
+          "red": 0.8111896219536289,
+          "ir": 0.8546100372440423,
+          "green": 1.0
+        }
+      },
+      "r_proxy": {
+        "r_heart_rms_mean": 0.8844620577470124,
+        "r_heart_rms_std": 0.02900505161318506,
+        "r_heart_rms_cv": 0.03279400326910207,
+        "r_heart_rms_mad": 0.02384261682966171,
+        "r_slow_coupling": -0.3355998476323111
+      },
+      "red_ir_heart_corr": 0.9903028720077988,
+      "red_ir_heart_lag_ms": 0.0
+    }
+  }
+}

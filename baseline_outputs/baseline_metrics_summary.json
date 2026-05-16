@@ -1,0 +1,81 @@
+{
+  "timing": {
+    "sample_rate_hz": 50.0,
+    "duration_seconds": 480.845631,
+    "count_based_sample_rate_hz": 49.8787936372037,
+    "seq_based_sample_rate_hz": 50.02437050322289,
+    "log_median_interval_seconds": 0.004773000000000138,
+    "log_median_sample_rate_hz": 209.51183741880808,
+    "bad_gap_count": 29,
+    "missing_sample_count": 70
+  },
+  "channels": {
+    "red": {
+      "slow_peak_hz": 0.30517578125,
+      "slow_peak_period_seconds": 3.2768,
+      "heart_peak_hz": 1.25732421875,
+      "estimated_hr_bpm": 75.439453125,
+      "slow_power": 0.7323588938985377,
+      "heart_power": 0.02463327721857974,
+      "slow_to_heart_power_ratio": 29.730469371587425,
+      "heart_peak_prominence_db": 15.002246973378687,
+      "quality_score": 60.32946004208565
+    },
+    "ir": {
+      "slow_peak_hz": 0.30517578125,
+      "slow_peak_period_seconds": 3.2768,
+      "heart_peak_hz": 1.25732421875,
+      "estimated_hr_bpm": 75.439453125,
+      "slow_power": 0.7293229115929761,
+      "heart_power": 0.02858301663319957,
+      "slow_to_heart_power_ratio": 25.515953089441986,
+      "heart_peak_prominence_db": 16.38743258754747,
+      "quality_score": 67.39014715278914
+    },
+    "green": {
+      "slow_peak_hz": 0.30517578125,
+      "slow_peak_period_seconds": 3.2768,
+      "heart_peak_hz": 1.2451171875,
+      "estimated_hr_bpm": 74.70703125,
+      "slow_power": 0.5473744199126666,
+      "heart_power": 0.09406982250846853,
+      "slow_to_heart_power_ratio": 5.818809957439549,
+      "heart_peak_prominence_db": 21.7096397256691,
+      "quality_score": 83.86474118596126
+    }
+  },
+  "slow_band_corr": {
+    "red": {
+      "red": 0.9999999999999998,
+      "ir": 0.9987963292483965,
+      "green": 0.915867991731149
+    },
+    "ir": {
+      "red": 0.9987963292483965,
+      "ir": 1.0,
+      "green": 0.921272982902213
+    },
+    "green": {
+      "red": 0.9158679917311491,
+      "ir": 0.9212729829022132,
+      "green": 0.9999999999999998
+    }
+  },
+  "heart_band_corr": {
+    "red": {
+      "red": 0.9999999999999999,
+      "ir": 0.9939653330422381,
+      "green": 0.819027095336803
+    },
+    "ir": {
+      "red": 0.9939653330422381,
+      "ir": 1.0,
+      "green": 0.8611264306053689
+    },
+    "green": {
+      "red": 0.819027095336803,
+      "ir": 0.861126430605369,
+      "green": 1.0
+    }
+  }
+}

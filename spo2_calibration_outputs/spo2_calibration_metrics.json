@@ -1,0 +1,107 @@
+{
+  "config": {
+    "ratio_window_csv_file": "ratio_sweep_outputs/ratio_sweep_window_metrics.csv",
+    "ratio_features_file": "ratio_sweep_outputs/ratio_sweep_features.npz",
+    "ratio_metrics_file": "ratio_sweep_outputs/ratio_sweep_metrics.json",
+    "cleaned_input_file": "slow_modulation_outputs/recommended_cleaned_ppg.npz",
+    "preprocessed_input_file": "preprocess_outputs/preprocessed_ppg.npz",
+    "calibration_model": "piecewise",
+    "quadratic_coeffs": [
+      -1.755350847,
+      -29.573163045,
+      110.586417515
+    ],
+    "piecewise_model_coeffs": [
+      113.5,
+      -26.34,
+      0.7,
+      -54.55,
+      -38.55,
+      0.87
+    ],
+    "spo2_clip_range": [
+      65.0,
+      100.0
+    ],
+    "calibration_valid_r_range": [
+      0.2,
+      1.4
+    ],
+    "physiological_spo2_range": [
+      65.0,
+      100.0
+    ],
+    "normal_resting_spo2_range": [
+      90.0,
+      100.0
+    ],
+    "normal_resting_range_is_required_for_ready": false,
+    "slow_modulation_band": [
+      0.15,
+      0.45
+    ],
+    "acc_motion_band": [
+      0.15,
+      0.6
+    ],
+    "min_accepted_window_fraction": 0.65,
+    "min_r_in_calibration_range_fraction": 0.95,
+    "min_physiological_spo2_fraction": 0.95,
+    "max_clamped_spo2_fraction": 0.05,
+    "max_r_star_cv": 0.05,
+    "max_spo2_window_jump_p95": 3.0,
+    "max_abs_spo2_slow_coupling": 0.3,
+    "max_abs_spo2_acc_coupling": 0.3
+  },
+  "summary": {
+    "window_count": 45,
+    "accepted_window_count": 32,
+    "accepted_window_fraction": 0.7111111111111111,
+    "r_star_median": 0.87,
+    "r_star_mean": 0.86,
+    "r_star_std": 0.024494897427831803,
+    "r_star_cv": 0.028482438869538745,
+    "r_star_mad": 0.020000000000000018,
+    "r_star_p05": 0.82,
+    "r_star_p95": 0.889,
+    "r_in_calibration_range_fraction": 1.0,
+    "spo2_median": 85.86850000000001,
+    "spo2_mean": 86.434,
+    "spo2_std": 1.2318122827768796,
+    "spo2_cv": 0.014251478385552739,
+    "spo2_mad": 0.8510000000000062,
+    "spo2_p05": 85.05605,
+    "spo2_p95": 88.51599999999999,
+    "spo2_unclamped_min": 84.632,
+    "spo2_unclamped_max": 88.51599999999999,
+    "spo2_in_physiological_range_fraction": 1.0,
+    "spo2_in_normal_resting_range_fraction": 0.0,
+    "spo2_clamped_fraction": 0.0,
+    "spo2_step_from_previous_median_pp": 0.0,
+    "spo2_step_from_previous_p95_pp": 1.5564999999999927,
+    "spo2_step_from_previous_max_pp": 2.0219999999999914,
+    "spo2_step_per_10s_p95_pp": 1.090999999999994,
+    "spo2_projection_agreement_median_pp": 0.4923465541095311,
+    "spo2_projection_agreement_p95_pp": 1.534881572061915,
+    "r_star_slow_coupling": -0.33375559830632656,
+    "r_star_acc_coupling": 0.25303005954036656,
+    "spo2_slow_coupling": 0.3187333979893767,
+    "spo2_acc_coupling": -0.2534277887821647,
+    "spo2_series_available_fraction": 1.0,
+    "ready_checks": {
+      "ratio_ready_recommended": true,
+      "accepted_window_fraction_ok": true,
+      "r_star_cv_ok": true,
+      "r_in_calibration_range_ok": true,
+      "physiological_spo2_range_ok": true,
+      "clamped_spo2_fraction_ok": true,
+      "spo2_jump_p95_ok": true,
+      "spo2_slow_coupling_ok": false,
+      "spo2_acc_coupling_ok": true
+    },
+    "spo2_calibration_ready_recommended": false,
+    "warnings": [
+      "estimated_spo2_mostly_below_normal_resting_range"
+    ]
+  }
+}

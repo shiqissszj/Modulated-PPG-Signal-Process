@@ -1,0 +1,60 @@
+{
+  "config": {
+    "input_file": "slow_modulation_outputs/recommended_cleaned_ppg.npz",
+    "green_ac_key": "green_clean_ac",
+    "green_heart_key": "green_clean_heart",
+    "heart_band_hz": [
+      0.7,
+      1.8
+    ],
+    "peak_polarity": "auto",
+    "selected_polarity": "positive",
+    "min_hr_bpm": 40.0,
+    "max_hr_bpm": 150.0,
+    "peak_prominence_z": 0.7,
+    "peak_smooth_seconds": 0.06,
+    "min_template_corr": 0.8,
+    "max_segment_rms_robust_z": 4.0,
+    "beat_pre_seconds": 0.35,
+    "beat_post_seconds": 0.55
+  },
+  "polarity_evaluations": {
+    "positive": {
+      "score": 1.3768266239271925,
+      "peak_count": 609,
+      "valid_interval_fraction": 1.0,
+      "detected_hr_bpm": 75.0000000000016,
+      "median_prominence_z": 2.7550622215205944
+    },
+    "negative": {
+      "score": 1.3768266239271925,
+      "peak_count": 609,
+      "valid_interval_fraction": 1.0,
+      "detected_hr_bpm": 75.0000000000016,
+      "median_prominence_z": 2.7550622215205944
+    }
+  },
+  "psd": {
+    "heart_peak_hz": 1.25732421875,
+    "estimated_hr_bpm": 75.439453125
+  },
+  "beats": {
+    "detected_peak_count": 609,
+    "valid_beat_count": 604,
+    "valid_beat_fraction": 0.9917898193760263,
+    "median_interval_seconds": 0.789999999999992,
+    "mean_interval_seconds": 0.789569536423841,
+    "interval_cv": 0.03008825867791629,
+    "median_hr_bpm": 75.94936708860835,
+    "mean_hr_bpm": 76.06019521638744,
+    "hr_std_bpm": 2.3091099533581314,
+    "template_corr_median": 0.9896540638641272,
+    "template_corr_p05": 0.9284837084885238,
+    "peak_prominence_median_z": 2.755831838489609,
+    "peak_prominence_p05_z": 1.5042676650832076,
+    "segment_rms_median_z": 0.9801980870103331,
+    "segment_rms_robust_z_p95": 2.1115000278880145,
+    "amplitude_rejected_count": 2,
+    "peak_vs_psd_hr_delta_bpm": 0.509913963608355
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "config": {
+    "input_file": "/Users/shiqissszj/Desktop/Sleepon/PPG_Modulated_Signal/Modulated Data/8min_data.txt",
+    "dc_median_window_seconds": 8.0,
+    "slow_modulation_band_hz": [
+      0.15,
+      0.45
+    ],
+    "heart_band_hz": [
+      0.7,
+      1.8
+    ]
+  },
+  "timing": {
+    "sample_rate_hz": 50.0,
+    "duration_seconds": 480.845631,
+    "count_based_sample_rate_hz": 49.8787936372037,
+    "seq_based_sample_rate_hz": 50.02437050322289,
+    "log_median_sample_rate_hz": 209.51183741880808,
+    "bad_gap_count": 29,
+    "missing_sample_count_from_seq": 70,
+    "interpolated_sample_count": 70
+  },
+  "channels": {
+    "red": {
+      "raw": {
+        "slow_peak_hz": 0.30517578125,
+        "slow_peak_period_seconds": 3.2768,
+        "heart_peak_hz": 1.25732421875,
+        "estimated_hr_bpm": 75.439453125,
+        "slow_power": 0.733788451286516,
+        "heart_power": 0.02431007879848378,
+        "slow_to_heart_power_ratio": 30.18453610697872,
+        "heart_peak_prominence_db": 15.927418184667221
+      },
+      "ac_normalized": {
+        "slow_peak_hz": 0.30517578125,
+        "slow_peak_period_seconds": 3.2768,
+        "heart_peak_hz": 1.25732421875,
+        "estimated_hr_bpm": 75.439453125,
+        "slow_power": 0.8210224118674662,
+        "heart_power": 0.0380375880127918,
+        "slow_to_heart_power_ratio": 21.584502455039395,
+        "heart_peak_prominence_db": 15.196704674524588
+      },
+      "dc_mean": 1609586.230908335,
+      "dc_std": 8503.494074783768,
+      "ac_std": 0.009524209548996479,
+      "log_od_std": 0.009476725672083096
+    },
+    "ir": {
+      "raw": {
+        "slow_peak_hz": 0.30517578125,
+        "slow_peak_period_seconds": 3.2768,
+        "heart_peak_hz": 1.25732421875,
+        "estimated_hr_bpm": 75.439453125,
+        "slow_power": 0.7306920230240272,
+        "heart_power": 0.028270512018657733,
+        "slow_to_heart_power_ratio": 25.846437535901185,
+        "heart_peak_prominence_db": 17.12701391743807
+      },
+      "ac_normalized": {
+        "slow_peak_hz": 0.30517578125,
+        "slow_peak_period_seconds": 3.2768,
+        "heart_peak_hz": 1.25732421875,
+        "estimated_hr_bpm": 75.439453125,
+        "slow_power": 0.8145625139195003,
+        "heart_power": 0.04263726503696727,
+        "slow_to_heart_power_ratio": 19.104473825752088,
+        "heart_peak_prominence_db": 16.639637741920133
+      },
+      "dc_mean": 1638205.4892676505,
+      "dc_std": 9052.509478131828,
+      "ac_std": 0.010163915208664007,
+      "log_od_std": 0.010110718007905962
+    },
+    "green": {
+      "raw": {
+        "slow_peak_hz": 0.30517578125,
+        "slow_peak_period_seconds": 3.2768,
+        "heart_peak_hz": 1.25732421875,
+        "estimated_hr_bpm": 75.439453125,
+        "slow_power": 0.5490636066272169,
+        "heart_power": 0.09392482415775788,
+        "slow_to_heart_power_ratio": 5.845777317604062,
+        "heart_peak_prominence_db": 25.099086932994563
+      },
+      "ac_normalized": {
+        "slow_peak_hz": 0.30517578125,
+        "slow_peak_period_seconds": 3.2768,
+        "heart_peak_hz": 1.25732421875,
+        "estimated_hr_bpm": 75.439453125,
+        "slow_power": 0.7535889210701336,
+        "heart_power": 0.14218146978685794,
+        "slow_to_heart_power_ratio": 5.300190820889156,
+        "heart_peak_prominence_db": 24.798682319124993
+      },
+      "dc_mean": 1169058.4659480753,
+      "dc_std": 6366.3849565321525,
+      "ac_std": 0.007968812989870452,
+      "log_od_std": 0.007957370598695257
+    }
+  },
+  "slow_band_corr_ac": {
+    "red": {
+      "red": 0.9999999999999998,
+      "ir": 0.9986510288085824,
+      "green": 0.8632269533070555
+    },
+    "ir": {
+      "red": 0.9986510288085824,
+      "ir": 1.0,
+      "green": 0.8703776443303057
+    },
+    "green": {
+      "red": 0.8632269533070555,
+      "ir": 0.8703776443303057,
+      "green": 1.0
+    }
+  },
+  "heart_band_corr_ac": {
+    "red": {
+      "red": 1.0,
+      "ir": 0.9903526467373708,
+      "green": 0.8110332658866807
+    },
+    "ir": {
+      "red": 0.9903526467373707,
+      "ir": 1.0,
+      "green": 0.8544119574429361
+    },
+    "green": {
+      "red": 0.8110332658866808,
+      "ir": 0.8544119574429361,
+      "green": 1.0
+    }
+  }
+}
